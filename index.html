@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Growth PM Learning Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <p class="eyebrow">Growth Product Management</p>
+          <h1>Learning Studio</h1>
+          <p class="brand-copy">
+            Programa practico basado en tu nanodegree, con avance por modulo,
+            quizzes, proyectos y seguimiento real de progreso.
+          </p>
+        </div>
+
+        <section class="sidebar-card" id="overviewStats"></section>
+
+        <div class="sidebar-section">
+          <button class="nav-button active" id="dashboardButton" type="button">
+            Dashboard
+          </button>
+          <div id="moduleNav" class="module-nav"></div>
+        </div>
+
+        <section class="sidebar-card info-card">
+          <h2>Persistencia</h2>
+          <p>Tu progreso se guarda localmente en este navegador.</p>
+        </section>
+
+        <div class="sidebar-actions">
+          <button id="exportButton" class="secondary-button" type="button">Exportar progreso</button>
+          <label class="secondary-button file-label" for="importInput">Importar progreso</label>
+          <input id="importInput" type="file" accept="application/json" hidden>
+          <button id="resetButton" class="danger-button" type="button">Reiniciar</button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar" id="topbar"></header>
+        <section id="viewRoot" class="view-root"></section>
+      </main>
+    </div>
+
+    <script src="./course-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
